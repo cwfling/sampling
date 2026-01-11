@@ -40,30 +40,34 @@ For the **Canadian General Social Survey on Giving, Volunteering, and Participat
 
 ## Part A - Survey Design: 
 
-The number of your chosen topic: `#`
+The number of your chosen topic: `#1`
 
 Describe the purpose of your survey:
 ```
-write your answer here...
+The purpose of this survey is to identify the key factors contributing to high turnover rates among entry and lower-level employees at the company. By understanding the employees' experiences, satisfaction, and reasons for leaving, the company aims to develop strategies to improve retention and overall job satisfaction.
 ```
 
 Describe your target population, sampling frame, sampling units, and observational units:
 ```
-write your answer here...
+Target population: All current and recently departed entry and lower-level employees at the company
+Sampling frame: A list of all current entry- and lower-level employees, as well as contactable former employees who left within the past 12 months
+Sampling units: Individual employees (current and former)
+Sampling strategy: Stratified random sampling. Could stratify based on different departments and job roles to capture diverse perspectives
+Observational units: Individual employees (current and former)
 ```
 
 Your 5-10 question survey:
 ```
-1. write your question here...
-2. write your question here...
-3. write your question here...
-4. write your question here...
-5. write your question here...
-6. write your question here... (optional)
-7. write your question here... (optional)
-8. write your question here... (optional)
-9. write your question here... (optional)
-10. write your question here... (optional)
+1.How long have you worked (or did you work) at the company?
+2.What department do/did you work in?
+3.What are/were the main reasons you considered leaving (or left) the company? (Select all that apply: compensation, management, workload, career growth, work-life balance, company culture, other)
+4.How satisfied are/were you with your job overall? (1 = Very dissatisfied, 5 = Very satisfied)
+5.How would you rate communication and support from your direct supervisor? (1 = Very poor, 5 = Excellent)
+6.What changes would most improve your job satisfaction? (Open-ended)
+7.Did you feel you had opportunities for advancement within the company? (Yes/No/Not sure)
+8.How likely are you to recommend the company as a good place to work? (1 = Not at all likely, 5 = Extremely likely)
+9.Were you provided with adequate training and resources to perform your job? (Yes/No)
+10.Any additional comments or suggestions? (Open-ended)
 ```
 
 ## Part B - Survey Evaluation:
@@ -71,7 +75,19 @@ Your 5-10 question survey:
 Identify and describe survey features:
 
 ```
-write your answer here
+1. Sample type - Stratified design with probability sampling. Stratification based on province/census metropolitan area levels. Sampling is from one randomly selected household member aged 15 and older
+2. Sample size - Around 50,000 units were used. 
+3. Target population - People 15 years and older living in the 10 provinces of Canada. Excludes full time (> 6 months) residents of institutions
+4. Sampling frame - All phone numbers obtained
+5. Survey mode(s) - Electronic questionnaire or computer assisted telephone interviewing. Rejective sampling was used to refine the groups and change the survey modes. All volunteers do a long interview but non-volunteers are randomly split into 2 groups for a long or short interview. 
+6. Timeline - Collection of information every 5 years, collects information from the past 12 months preceeding interview date
+7. Response rate - 41.9%
+8. Weights - Weighting factors were used to calculate estimates of the number of people having one or several given characteristics. Bootstrap weights were also used for the purpose of design-based variance estimations to make the target population with certain characteristics representative of independent estimates.
+9. Data processing - Used the SSPE standard set of generalized processing. Includes the listed cleaning and imputation below.
+10. Cleaning, imputation, etc - Edits were made both automatically and manually at various stages using data like birthdate to correlate with the respondant's age. Our of range values were identified and edited out with the CATI system. If the interviewer was unable to correctly resolve any detected errors, the error was forwarded to the head office. Imputations were made using donor records through a score function. High donor scores which meant a closely matching record were used to fill missing information. 
+11. Sources of error - Sampling error as estimates based on the sample will vary versus a complete census. Non-sampling error from nonresponses, or selection bias due to imperfect coverage. 
+12. Limitations, known biases, etc - Minimum sample sizes were determined to ensure estimates would have acceptable sampling variability at the stratum level. Questions related to income had high non-response rates and received responses had rough estimates. 
+13. Link to documentation and any additional sources used - https://www23.statcan.gc.ca/imdb/p2SV.pl?Function=getSurvey&Id=796234
 ```
 
 ## Rubric
